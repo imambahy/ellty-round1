@@ -1,0 +1,47 @@
+.checkboxWrapper {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+  user-select: none;
+}
+
+.checkbox {
+  width: 23px;
+  height: 23px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.checkboxWrapper:hover .checkbox {
+  border-color: #888;
+}
+
+.checked {
+  background-color: #2469f6;
+  border-color: #2469f6;
+  color: white;
+}
+
+.checkboxWrapper:hover .checked {
+  border-color: #1a56d6;
+  background-color: #1a56d6;
+}
+
+.checkbox svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.label {
+  font-size: 14px;
+  color: var(--color-text-main);
+  font-weight: 400;
+}
